@@ -1,0 +1,7 @@
+Proyecto creado por Irma Rivera
+
+Estuvi muy interesante crear la función del shape como comando fácil de usar, así se crea la figura y el shape lo guarda como un ente completo para la movilidad. 
+
+La otra manera que tenía en mente de cómmo podía funcionar es por medio de dibujos uno a uno, se crea la pantalla, se establece en blanco y se va dibujando con cada input del teclado, primero se colorea nuevamente la pantalla de blanco para que la figura anterior se borre y posterior a eso se cambia de posición con todo y coordenadas.
+
+En cada línea de código esta comentada la funcionalidad de los comandos utilizados, estuvo interesante y desafiante este reto.
